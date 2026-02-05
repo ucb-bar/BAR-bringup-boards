@@ -1,3 +1,6 @@
 [submodule "carrier_boards/Sophia-Lake"]
 	path = carrier_boards/Sophia-Lake
 	url = git@github.com:ucb-bar/Sophia-Lake.git
+[submodule "carrier_boards/Bora-Lake"]
+	path = carrier_boards/Bora-Lake
+	url = git@github.com:ucb-bar/Bora-Lake.git
